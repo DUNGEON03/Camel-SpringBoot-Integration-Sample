@@ -1,0 +1,17 @@
+2026-06-04T17:30:40.374+05:30  INFO 22324 --- [springboot-camel-integration] [main] .s.SpringbootCamelIntegrationApplication : Starting SpringbootCamelIntegrationApplication using Java 21.0.10 with PID 22324 (Z:\EclipseWorkspace\springboot-camel-integration\target\classes started by Udit in Z:\EclipseWorkspace\springboot-camel-integration)
+2026-06-04T17:30:40.384+05:30  INFO 22324 --- [springboot-camel-integration] [main] .s.SpringbootCamelIntegrationApplication : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T17:30:41.921+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-04T17:30:41.938+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-04T17:30:41.942+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-04T17:30:42.026+05:30  INFO 22324 --- [springboot-camel-integration] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1553 ms
+2026-06-04T17:30:43.096+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-04T17:30:43.441+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.a.c.impl.engine.AbstractCamelContext   : Apache Camel 4.20.0 (camel-1) is starting
+2026-06-04T17:30:43.467+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.a.c.impl.engine.AbstractCamelContext   : Routes startup (total:1)
+2026-06-04T17:30:43.468+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.a.c.impl.engine.AbstractCamelContext   :     Started route1 (file://Z:%5CEclipseWorkspace%5CFileMove)
+2026-06-04T17:30:43.468+05:30  INFO 22324 --- [springboot-camel-integration] [main] o.a.c.impl.engine.AbstractCamelContext   : Apache Camel 4.20.0 (camel-1) started in 24ms (build:0ms init:0ms start:24ms boot:1s330ms)
+2026-06-04T17:30:43.476+05:30  INFO 22324 --- [springboot-camel-integration] [main] .s.SpringbootCamelIntegrationApplication : Started SpringbootCamelIntegrationApplication in 3.715 seconds (process running for 4.402)
+2026-06-04T17:30:44.503+05:30  INFO 22324 --- [springboot-camel-integration] [Camel (camel-1) thread #1 - file://Z:%5CEclipseWorkspace%5CFileMove] route1                                   : Processing file :New Text Document.txt
+2026-06-04T17:31:41.538+05:30  INFO 22324 --- [springboot-camel-integration] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-04T17:31:41.539+05:30  INFO 22324 --- [springboot-camel-integration] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-04T17:31:41.541+05:30  INFO 22324 --- [springboot-camel-integration] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-04T17:31:41.707+05:30  INFO 22324 --- [springboot-camel-integration] [Camel (camel-1) thread #1 - file://Z:%5CEclipseWorkspace%5CFileMove] route1                                   : Processing file :912AB52687E0EEF-0000000000000001
